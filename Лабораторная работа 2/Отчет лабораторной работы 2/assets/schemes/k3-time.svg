@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="322" viewBox="0 0 852 322" role="img">
+<title>Цепь управления контактором K3</title>
+<style>path,rect,circle{stroke:#181818;stroke-width:1.6;fill:none}text{fill:#181818;font-family:"Times New Roman",serif;font-size:18px}.joint{fill:#181818;stroke:none}.link{stroke-dasharray:5 5}.small{font-size:16px}</style>
+<rect x="18" y="128" width="93" height="96"/>
+<text x="64.5" y="172" text-anchor="middle">T2</text>
+<text x="64.5" y="192" text-anchor="middle">~220 В</text>
+<path d="M111 176 H169 M111 209 H124 V237 H273 V176 H251"/>
+<rect x="120" y="169" width="38" height="14"/>
+<text x="139" y="142" text-anchor="middle" class="small">FU2</text>
+<text x="139" y="159" text-anchor="middle" class="small">0,5 А</text>
+<path d="M210 135 L251 176 L210 217 L169 176 Z"/>
+<path d="M190 176 H229 M201 167 L217 176 L201 185 Z M217 166 V186"/>
+<text x="163" y="166" text-anchor="middle" class="small">1</text>
+<text x="257" y="166" text-anchor="middle" class="small">2</text>
+<text x="219" y="131" text-anchor="start" class="small">3</text>
+<text x="222" y="224" text-anchor="start" class="small">4</text>
+<text x="157" y="265" text-anchor="middle" class="small">VD1–VD4</text>
+<text x="157" y="285" text-anchor="middle" class="small">КЦ402А</text>
+<path d="M210 135 V91 H300 M210 217 V307 H834"/>
+<path d="M210 116 H297 V247 M297 280 V307"/>
+<rect x="289" y="247" width="16" height="33"/>
+<text x="309" y="259" text-anchor="start" class="small">R8</text>
+<text x="309" y="277" text-anchor="start" class="small">44 кОм</text>
+<circle cx="210" cy="116" r="3" class="joint"/>
+<circle cx="297" cy="307" r="3" class="joint"/>
+<rect x="300" y="79" width="42" height="24"/>
+<text x="321" y="71" text-anchor="middle">K3</text>
+<path d="M342 91 H410 M438 91 H578 M606 91 H733"/>
+<path d="M410 91 L435 77"/>
+<text x="424" y="71" text-anchor="middle">K3-1</text>
+<path d="M578 91 L610 76 M606 91 V72"/>
+<path d="M379 91 V144 H410 M438 144 H513 V91"/>
+<path d="M410 144 L435 130"/>
+<circle cx="379" cy="91" r="3" class="joint"/>
+<circle cx="513" cy="91" r="3" class="joint"/>
+<path d="M424 137 V187 M592 84 V187" class="link"/>
+<path d="M369 233 V194 H410 M438 194 H463 M491 194 H524 V233"/>
+<path d="M410 194 L435 180"/>
+<path d="M463 194 L495 179 M491 194 V175"/>
+<text x="424" y="217" text-anchor="middle">SA13</text>
+<text x="477" y="217" text-anchor="middle">K3-2</text>
+<path d="M362 240 L369 233 L376 240 M362 249 L369 242 L376 249"/>
+<text x="378" y="250" text-anchor="start">XT21</text>
+<path d="M517 240 L524 233 L531 240 M517 249 L524 242 L531 249"/>
+<text x="515" y="250" text-anchor="end">XT22</text>
+<path d="M369 242 V277 H402.5 M490.5 277 H524 V242"/>
+<rect x="402.5" y="263" width="88" height="28"/>
+<text x="446.5" y="283" text-anchor="middle">Таймер</text>
+<path d="M541 233 V194 H578 M606 194 H639 M667 194 H707 V233"/>
+<path d="M578 194 L603 180"/>
+<path d="M639 194 L664 180"/>
+<text x="592" y="217" text-anchor="middle">SA14</text>
+<text x="653" y="217" text-anchor="middle">K3-3</text>
+<path d="M534 240 L541 233 L548 240 M534 249 L541 242 L548 249"/>
+<text x="550" y="250" text-anchor="start">XT23</text>
+<path d="M700 240 L707 233 L714 240 M700 249 L707 242 L714 249"/>
+<text x="698" y="250" text-anchor="end">XT24</text>
+<path d="M541 242 V277 H580.0 M668.0 277 H707 V242"/>
+<rect x="580.0" y="263" width="88" height="28"/>
+<text x="624.0" y="283" text-anchor="middle">Таймер</text>
+<path d="M708 39 L716 47 L724 39 M716 47 V91"/>
+<circle cx="716" cy="91" r="3" class="joint"/>
+<text x="716" y="29" text-anchor="middle">XT19</text>
+<path d="M789 39 L797 47 L805 39 M797 47 V91"/>
+<circle cx="797" cy="91" r="3" class="joint"/>
+<text x="797" y="29" text-anchor="middle">XT20</text>
+<text x="756.5" y="52" text-anchor="middle" class="small">Осц.</text>
+<rect x="733" y="84" width="45" height="14"/>
+<path d="M778 91 H834 V307"/>
+<text x="755.5" y="122" text-anchor="middle">R11</text>
+<text x="755.5" y="142" text-anchor="middle">51 Ом</text>
+</svg>

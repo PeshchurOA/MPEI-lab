@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="486" viewBox="0 0 1120 486">
+  <defs>
+    <g id="normal-open">
+      <path d="M0 0h26l40-20M66 0h26"/>
+    </g>
+    <g id="normal-closed-down">
+      <path d="M0 0h24l43 21M92 0H59v27"/>
+    </g>
+    <g id="normal-closed-up">
+      <path d="M0 0h24l43-21M92 0H59v-27"/>
+    </g>
+    <g id="push-button">
+      <path d="M33 -34v-8h26v8"/>
+    </g>
+    <g id="stop-button">
+      <use href="#normal-closed-down"/>
+      <use href="#push-button"/>
+      <path d="M46 -42V11" stroke-dasharray="4 4"/>
+    </g>
+    <g id="start-button">
+      <use href="#normal-open"/>
+      <use href="#push-button"/>
+      <path d="M46 -42v32" stroke-dasharray="4 4"/>
+    </g>
+    <g id="overload-contact">
+      <use href="#normal-closed-up"/>
+      <path d="M42 -10V30" stroke-dasharray="4 4"/>
+      <path d="M22 38h13v-8h16v8h13"/>
+    </g>
+    <g id="heater">
+      <path d="M0 0h18m58 0h18"/>
+      <rect x="18" y="-11" width="58" height="22" fill="#fff"/>
+      <path d="M29 4h13v-8h18v8h7"/>
+    </g>
+  </defs>
+  <g fill="#111" font-family="Times New Roman, Liberation Serif, serif" font-size="23" text-anchor="middle">
+    <text x="560" y="34" font-weight="bold">а) Силовая цепь</text>
+    <text x="76" y="127">XT7</text><text x="1044" y="127">XT8</text>
+    <text x="132" y="95">XT1</text><text x="379" y="95">XT4</text>
+    <text x="444" y="95">XT2</text><text x="680" y="95">XT5</text>
+    <text x="745" y="95">XT3</text><text x="992" y="95">XT6</text>
+    <text x="215" y="204">K1-1</text><text x="330" y="204">KK1</text>
+    <text x="516" y="204">K1-2</text><text x="631" y="204">KK1</text>
+    <text x="817" y="204">K1-3</text><text x="932" y="204">KK1</text>
+    <text x="560" y="278" font-weight="bold">б) Цепь управления</text>
+    <text x="75" y="324">L</text><text x="1045" y="324">N</text>
+    <text x="192" y="309">«Стоп»</text>
+    <text x="431" y="309">«Пуск»</text>
+    <text x="431" y="475">K1-4</text>
+    <text x="686" y="309">KK1 (95–96)</text><text x="875" y="327">K1</text>
+  </g>
+  <g stroke="#111" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 154h93m92 0h22m94 0h93m92 0h22m94 0h93m92 0h22m94 0h65"/>
+    <use href="#normal-open" x="169" y="154"/><use href="#heater" x="283" y="154"/>
+    <use href="#normal-open" x="470" y="154"/><use href="#heater" x="584" y="154"/>
+    <use href="#normal-open" x="771" y="154"/><use href="#heater" x="885" y="154"/>
+    <path stroke-width="1.5" d="M132 104v34m247-34l11 34m54-34l-11 34m247-34l11 34m54-34l-11 34m258-34v34"/>
+    <path d="M76 154h1m55 0h1m257 0h1m42 0h1m257 0h1m42 0h1m257 0h1m51 0h1" stroke-width="8"/>
+    <path d="M75 362h71m92 0h147m92 0h163m92 0h119m48 0h146M323 362v81h62m92 0h67v-81"/>
+    <use href="#stop-button" x="146" y="362"/>
+    <use href="#start-button" x="385" y="362"/><use href="#normal-open" x="385" y="443"/>
+    <use href="#overload-contact" x="640" y="362"/>
+    <rect x="851" y="346" width="48" height="32"/>
+    <circle cx="323" cy="362" r="4" fill="#111"/><circle cx="544" cy="362" r="4" fill="#111"/>
+    <circle cx="75" cy="362" r="5" fill="#fff"/><circle cx="1045" cy="362" r="5" fill="#fff"/>
+  </g>
+</svg>

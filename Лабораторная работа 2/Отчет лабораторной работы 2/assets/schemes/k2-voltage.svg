@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="322" viewBox="0 0 852 322" role="img">
+<title>Цепь управления контактором K2</title>
+<style>path,rect,circle{stroke:#181818;stroke-width:1.6;fill:none}text{fill:#181818;font-family:"Times New Roman",serif;font-size:18px}.joint{fill:#181818;stroke:none}.link{stroke-dasharray:5 5}.small{font-size:16px}</style>
+<rect x="18" y="128" width="115" height="96"/>
+<text x="75.5" y="172" text-anchor="middle" class="small">Регулируемый</text>
+<text x="75.5" y="192" text-anchor="middle" class="small">источник ~</text>
+<path d="M133 151 H150 V91 H300 M133 201 H150 V307 H834"/>
+<rect x="213" y="84" width="38" height="14"/>
+<text x="232" y="74" text-anchor="middle" class="small">FU1  0,5 А</text>
+<path d="M182 91 V176 M182 210 V307"/>
+<circle cx="182" cy="193" r="17"/>
+<text x="182" y="199" text-anchor="middle">V</text>
+<circle cx="182" cy="91" r="3" class="joint"/>
+<circle cx="182" cy="307" r="3" class="joint"/>
+<rect x="300" y="79" width="42" height="24"/>
+<text x="321" y="71" text-anchor="middle">K2</text>
+<path d="M342 91 H410 M438 91 H578 M606 91 H733"/>
+<path d="M410 91 L435 77"/>
+<text x="424" y="71" text-anchor="middle">K2-1</text>
+<path d="M578 91 L610 76 M606 91 V72"/>
+<path d="M379 91 V144 H410 M438 144 H513 V91"/>
+<path d="M410 144 L435 130"/>
+<circle cx="379" cy="91" r="3" class="joint"/>
+<circle cx="513" cy="91" r="3" class="joint"/>
+<path d="M424 137 V187 M592 84 V187" class="link"/>
+<path d="M369 233 V194 H410 M438 194 H463 M491 194 H524 V233"/>
+<path d="M410 194 L435 180"/>
+<path d="M463 194 L495 179 M491 194 V175"/>
+<text x="424" y="217" text-anchor="middle">SA11</text>
+<text x="477" y="217" text-anchor="middle">K2-2</text>
+<path d="M362 240 L369 233 L376 240 M362 249 L369 242 L376 249"/>
+<text x="378" y="250" text-anchor="start">XT15</text>
+<path d="M517 240 L524 233 L531 240 M517 249 L524 242 L531 249"/>
+<text x="515" y="250" text-anchor="end">XT16</text>
+<path d="M369 242 V277 H402.5 M490.5 277 H524 V242"/>
+<rect x="402.5" y="263" width="88" height="28"/>
+<text x="446.5" y="283" text-anchor="middle">Таймер</text>
+<path d="M541 233 V194 H578 M606 194 H639 M667 194 H707 V233"/>
+<path d="M578 194 L603 180"/>
+<path d="M639 194 L664 180"/>
+<text x="592" y="217" text-anchor="middle">SA12</text>
+<text x="653" y="217" text-anchor="middle">K2-3</text>
+<path d="M534 240 L541 233 L548 240 M534 249 L541 242 L548 249"/>
+<text x="550" y="250" text-anchor="start">XT17</text>
+<path d="M700 240 L707 233 L714 240 M700 249 L707 242 L714 249"/>
+<text x="698" y="250" text-anchor="end">XT18</text>
+<path d="M541 242 V277 H580.0 M668.0 277 H707 V242"/>
+<rect x="580.0" y="263" width="88" height="28"/>
+<text x="624.0" y="283" text-anchor="middle">Таймер</text>
+<path d="M708 39 L716 47 L724 39 M716 47 V91"/>
+<circle cx="716" cy="91" r="3" class="joint"/>
+<text x="716" y="29" text-anchor="middle">XT13</text>
+<path d="M789 39 L797 47 L805 39 M797 47 V91"/>
+<circle cx="797" cy="91" r="3" class="joint"/>
+<text x="797" y="29" text-anchor="middle">XT14</text>
+<text x="756.5" y="52" text-anchor="middle" class="small">Осц.</text>
+<rect x="733" y="84" width="45" height="14"/>
+<path d="M778 91 H834 V307"/>
+<text x="755.5" y="122" text-anchor="middle">R10</text>
+<text x="755.5" y="142" text-anchor="middle">51 Ом</text>
+</svg>

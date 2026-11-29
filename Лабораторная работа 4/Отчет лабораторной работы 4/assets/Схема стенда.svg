@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594" height="264" viewBox="0 0 594 264">
+  <title>Схема испытательной установки</title>
+  <desc>Схема выполнена  На верхней шине последовательно включены LR1 и LR2. Параллельные ветви после LR2 содержат C1–C4, R1–R4 и R, а также Q.</desc>
+
+  <g fill="none" stroke="#000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Верхняя шина и индуктивности -->
+    <path d="M 72,128 V 46 H 105
+             M 105,46 a 9,12 0 0 1 18,0 a 9,12 0 0 1 18,0 a 9,12 0 0 1 18,0
+             H 225
+             M 225,46 a 9,12 0 0 1 18,0 a 9,12 0 0 1 18,0 a 9,12 0 0 1 18,0
+             H 571" />
+
+    <!-- Выключатель питания и обратный провод с амперметром -->
+    <path d="M 22,120 H 46 M 22,149 H 46
+             M 59,101 L 72,128 M 59,130 L 72,157 V 225 H 120
+             M 63,110 V 138 M 68,120 V 149" />
+    <circle cx="142" cy="225" r="22" />
+    <path d="M 164,225 H 571 M 571,46 l 13,-9 m -13,9 l 13,9
+             M 571,225 l 13,-9 m -13,9 l 13,9" />
+
+    <!-- Ветвь SA и C5 -->
+    <path d="M 190,46 V 79 M 177,85 L 190,107 V 169
+             M 176,169 H 204 M 176,181 H 204 M 190,181 V 225" />
+
+    <!-- Переключаемые ёмкость и сопротивление -->
+    <path d="M 320,46 V 137 M 305,137 H 335 M 305,149 H 335 M 320,149 V 225
+             M 307,164 L 333,119
+             M 420,46 V 129 M 420,168 V 225 M 407,178 L 435,120" />
+    <rect x="412" y="129" width="16" height="39" />
+
+    <!-- Полюс выключателя -->
+    <path d="M 541,46 V 133 M 528,139 L 541,161 V 225" />
+  </g>
+
+  <g fill="#000">
+    <path d="M 333,119 L 321,127 L 332,134 Z M 435,120 L 423,129 L 434,135 Z" />
+    <circle cx="190" cy="46" r="3.2" />
+    <circle cx="190" cy="225" r="3.2" />
+    <circle cx="320" cy="46" r="3.2" />
+    <circle cx="320" cy="225" r="3.2" />
+    <circle cx="420" cy="46" r="3.2" />
+    <circle cx="420" cy="225" r="3.2" />
+    <circle cx="541" cy="46" r="3.2" />
+    <circle cx="541" cy="225" r="3.2" />
+  </g>
+
+  <g fill="#000" font-family="Times New Roman, Times, serif" font-size="24">
+    <text x="132" y="29" text-anchor="middle">LR1</text>
+    <text x="252" y="29" text-anchor="middle">LR2</text>
+    <text x="569" y="27" text-anchor="middle">XS1</text>
+    <text x="569" y="209" text-anchor="middle">XS2</text>
+    <text x="86" y="136">SA5</text>
+    <text x="142" y="232" text-anchor="middle" font-size="21">PA4</text>
+    <text x="204" y="91">SA</text>
+    <text x="211" y="179">C5</text>
+    <text x="334" y="106">C1–C4</text>
+    <text x="342" y="151">SA1</text>
+    <text x="433" y="106">R1–R4, R</text>
+    <text x="444" y="151">SA2</text>
+    <text x="553" y="151">Q</text>
+  </g>
+</svg>

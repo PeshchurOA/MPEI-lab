@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="452" viewBox="0 0 600 452" role="img">
+  <title>Принципиальная схема лабораторного стенда</title>
+  <defs>
+    <g id="coil-branch">
+      <path d="M0 130 V112 H34 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 H112"/>
+      <path d="M-8 137 L0 153 V177 H43 l24 -12 M69 177 H112"/>
+    </g>
+    <g id="pilot-lamp">
+      <circle r="10"/>
+      <path d="M-7 -7 L7 7 M7 -7 L-7 7"/>
+    </g>
+    <g id="supply-switch">
+      <rect x="-15" y="-20" width="30" height="40"/>
+      <rect x="-6" y="-13" width="12" height="26"/>
+      <path d="M-6 7 H6"/>
+    </g>
+    <path id="channel-mark" d="M0 0 V25"/>
+  </defs>
+
+  <rect width="600" height="452" fill="white"/>
+  <g fill="none" stroke="#111" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="64" y="11" width="38" height="26"/>
+    <path d="M83 37 V53" stroke-dasharray="4 4"/>
+    <rect x="67" y="53" width="32" height="30"/>
+    <rect x="213" y="53" width="32" height="30"/>
+    <rect x="359" y="53" width="32" height="30"/>
+    <rect x="505" y="53" width="32" height="30"/>
+
+    <use href="#coil-branch" x="27"/>
+    <use href="#coil-branch" x="173"/>
+    <use href="#coil-branch" x="319"/>
+    <use href="#coil-branch" x="465"/>
+    <path d="M139 112 V128 M139 158 V177 M285 112 V177 M431 112 V177 M577 112 V177"/>
+    <circle cx="139" cy="143" r="15"/>
+
+    <rect x="237" y="216" width="125" height="49"/>
+    <path d="M362 224 H446 V233 M362 255 H390 l19 -8 M413 255 H446 V253"/>
+    <circle cx="446" cy="243" r="10"/>
+    <path d="M440 243 c2 -4 4 -4 6 0 s4 4 6 0" stroke-width="1.6"/>
+
+    <path d="M299.5 265 V286 M130 286 H471 M130 281 V291 M471 281 V291"/>
+    <use href="#channel-mark" x="130" y="297"/>
+    <use href="#channel-mark" x="161" y="297"/>
+    <use href="#channel-mark" x="192" y="297"/>
+    <use href="#channel-mark" x="223" y="297"/>
+    <use href="#channel-mark" x="254" y="297"/>
+    <use href="#channel-mark" x="285" y="297"/>
+    <use href="#channel-mark" x="316" y="297"/>
+    <use href="#channel-mark" x="347" y="297"/>
+    <use href="#channel-mark" x="378" y="297"/>
+    <use href="#channel-mark" x="409" y="297"/>
+    <use href="#channel-mark" x="440" y="297"/>
+    <use href="#channel-mark" x="471" y="297"/>
+    <path d="M184 345 q4 6 12 6 H246 q6 0 8 5 q2 -5 8 -5 H312 q8 0 12 -6"/>
+    <path d="M339 345 q4 6 12 6 H401 q6 0 8 5 q2 -5 8 -5 H467 q8 0 12 -6"/>
+
+    <use href="#pilot-lamp" x="51" y="327"/>
+    <use href="#pilot-lamp" x="549" y="327"/>
+    <use href="#supply-switch" x="51" y="380"/>
+    <use href="#supply-switch" x="549" y="380"/>
+    <path d="M98 428 c3 -5 6 -5 9 0 s6 5 9 0 M582 423 H598 M582 430 h3 m3.5 0 h3 m3.5 0 h3"/>
+
+    <!-- Clean ESKD panel switches SA5 and SA6 + indicator HG -->
+    <circle cx="236" cy="422" r="9" fill="white"/>
+    <path d="M230 415 L218 399" stroke-width="2.3"/>
+    <rect x="336" y="376" width="38" height="24"/>
+    <circle cx="355" cy="424" r="9" fill="white"/>
+    <path d="M349 417 L337 405" stroke-width="2.3"/>
+  </g>
+
+  <g fill="#111" font-family="Times New Roman, Liberation Serif, serif" font-size="18.5" text-anchor="middle">
+    <text x="83" y="30">НР</text>
+    <text x="83" y="75">1</text>
+    <text x="229" y="75">2</text>
+    <text x="375" y="75">3</text>
+    <text x="521" y="75">4</text>
+    <text x="83" y="101">N1</text>
+    <text x="229" y="101">N2</text>
+    <text x="375" y="101">N3</text>
+    <text x="521" y="101">N4</text>
+    <text x="139" y="148" font-size="13.5">PA1</text>
+    <text x="55" y="150">SF2</text>
+    <text x="201" y="150">SF2</text>
+    <text x="347" y="150">SF1</text>
+    <text x="493" y="150">SF1</text>
+    <text x="83" y="199">SA1</text>
+    <text x="229" y="199">SA2</text>
+    <text x="375" y="199">SA3</text>
+    <text x="521" y="199">SA4</text>
+
+    <text x="299.5" y="247">ИТ</text>
+    <text x="399" y="277">СИТ</text>
+    <text x="130" y="341">1</text>
+    <text x="161" y="341">2</text>
+    <text x="192" y="341">3</text>
+    <text x="223" y="341">4</text>
+    <text x="254" y="341">5</text>
+    <text x="285" y="341">6</text>
+    <text x="316" y="341">7</text>
+    <text x="347" y="341">8</text>
+    <text x="378" y="341">9</text>
+    <text x="409" y="341">10</text>
+    <text x="440" y="341">11</text>
+    <text x="471" y="341">12</text>
+    <text x="130" y="374">N1</text>
+    <text x="161" y="374">N2</text>
+    <text x="254" y="374">N3</text>
+    <text x="409" y="374">N4</text>
+
+    <text x="51" y="310">СЛ</text>
+    <text x="549" y="310">СЛ</text>
+    <text x="50" y="433">SF1 220 В</text>
+    <text x="534" y="433">SF2 110 В</text>
+    <text x="266" y="427">SA5</text>
+    <text x="355" y="394">HG</text>
+    <text x="387" y="429">SA6</text>
+  </g>
+</svg>

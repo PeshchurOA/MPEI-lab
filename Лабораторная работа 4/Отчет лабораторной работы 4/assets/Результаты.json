@@ -1,0 +1,65 @@
+{
+  "L_mean_mH": 23.335551698751964,
+  "L_min_mH": 23.05393774467839,
+  "L_max_mH": 23.65826824182181,
+  "L_relative_span_percent": 2.589741630902773,
+  "baseline_decay_s_inv": 241.51476724475097,
+  "series_R_estimate_ohm": 11.271760674103868,
+  "first_point_period_us": 305.61266227801303,
+  "first_point_frequency_khz": 3.272115731547501,
+  "first_peak_min_v": 22.305654956725185,
+  "first_peak_max_v": 23.087321184448523,
+  "speed_ratio": 4.387297540846063,
+  "damping_ratio": 20.33818353441449,
+  "shunt_50_alternative_kohm": 57.00696675890498,
+  "source_frequency_hz": 50,
+  "crest_change_pct": 5.0,
+  "phase_estimate": {
+    "reactance_ohm": 7.331079778426399,
+    "degrees": 33.039713840314825,
+    "half_period_ms": 10.0,
+    "first_peak_ms": 0.1528063311390065,
+    "short_front_change_pct_amplitude": 3.9599115861546963,
+    "time_to_crest_ms": 3.1644603422047317,
+    "large_C_first_peak_min_ms": 0.47700445011269854,
+    "large_C_first_peak_max_ms": 0.6789136643152374
+  },
+  "model_peak_limit_us": 1010.8262410425991,
+  "model_frequency_min_kHz": 0.49464485556319127,
+  "critical": [
+    {
+      "C_uF": 0.1,
+      "Rcrit_ohm": 241.53442662875187,
+      "Rcrit_series_ohm": 238.74898373822438,
+      "U0_V": 11.399017925311714,
+      "U_source_V": 11.60790952586512,
+      "Rstep_min_ohm": 241.45418949882662
+    },
+    {
+      "C_uF": 0.25,
+      "Rcrit_ohm": 152.75978429793608,
+      "Rcrit_series_ohm": 149.9928847704828,
+      "U0_V": 11.152827478362592,
+      "U_source_V": 11.475959450984172,
+      "Rstep_min_ohm": 154.32422513872257
+    }
+  ],
+  "critical_experiment": {
+    "C_uF": 0.1,
+    "R_exp_ohm": 300,
+    "R_calc_ohm": 241.53442662875187,
+    "difference_ohm": 58.46557337124813,
+    "overshoot_fraction": 0.014758123616808873,
+    "overshoot_V": 0.1651074578796857,
+    "overshoot_div": 0.03302149157593714,
+    "model_steady_V": 11.18756436567826,
+    "model_peak_time_us": 249.34447330142032
+  },
+  "stray": {
+    "C_nF": 0.4085315955661516,
+    "period_us": 19.4,
+    "frequency_kHz": 51.54639175257732,
+    "Rcrit_ohm": 3778.9071022816497,
+    "peak_V": 54.5
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "n3_h_mm": [
+    0.0,
+    4.25,
+    8.5,
+    12.75,
+    17.0
+  ],
+  "n4_h_mm": [
+    0.0,
+    3.75,
+    7.5,
+    11.25,
+    15.0
+  ],
+  "n2_fit": {
+    "baseline_c": 17.6,
+    "time_constant_min": 128.80169196896867,
+    "temperature_limit_c": 34.40759736385214,
+    "initial_slope_k_min": 0.13049205415641188,
+    "rms_residual_k": 0.27160007651212703,
+    "sample_count": 25,
+    "free_baseline": {
+      "baseline_c": 17.934769230769227,
+      "time_constant_min": null,
+      "temperature_limit_c": null,
+      "initial_slope_k_min": 0.10338461538461552,
+      "rms_residual_k": 0.2378260514940084
+    },
+    "sensitivity": [
+      {
+        "baseline_c": 17.4,
+        "time_constant_min": 78.23629595369441,
+        "temperature_limit_c": 29.113185224790833,
+        "initial_slope_k_min": 0.14971548795872822,
+        "rms_residual_k": 0.3111982593529214
+      },
+      {
+        "baseline_c": 17.5,
+        "time_constant_min": 97.20200066662834,
+        "temperature_limit_c": 31.100292320169423,
+        "initial_slope_k_min": 0.13991782295525027,
+        "rms_residual_k": 0.2901321240136049
+      },
+      {
+        "baseline_c": 17.7,
+        "time_constant_min": 192.0769808255321,
+        "temperature_limit_c": 41.02455778451706,
+        "initial_slope_k_min": 0.12143338407481158,
+        "rms_residual_k": 0.25630450926382836
+      },
+      {
+        "baseline_c": 17.8,
+        "time_constant_min": 382.9715114738483,
+        "temperature_limit_c": 60.97522414612641,
+        "initial_slope_k_min": 0.1127374304683096,
+        "rms_residual_k": 0.24502012350691937
+      }
+    ],
+    "check": {
+      "half_duration_min": 24.0,
+      "rise_1_k": 2.8573386729792136,
+      "rise_2_k": 5.228921760828714,
+      "ratio": 1.8299971964390074,
+      "time_constant_min": 128.80169196896873
+    }
+  },
+  "average_rates_k_min": {
+    "n1_0_60": 0.063,
+    "n1_12_60": 0.073,
+    "n2_12_60": 0.113
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222">
+  <g stroke="#252525" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 116 V53 H174 M246 53 H283 M384 53 H509 M623 53 H736 V184 H100 V130"/>
+    <rect x="174" y="42" width="72" height="22" fill="white"/>
+    <path d="M283 53 q 0 -17 13 -17 q 13 0 13 17 q 0 -17 13 -17 q 13 0 13 17 q 0 -17 13 -17 q 13 0 13 17 q 0 -17 12 -17 q 11 0 11 17"/>
+    <path d="M79 116 H121 M88 130 H112"/>
+    <path d="M460 53 V131 H490 M645 131 H674 V53"/>
+    <rect x="490" y="114" width="155" height="34" rx="2" fill="white"/>
+    <rect x="509" y="36" width="114" height="34" rx="2" fill="white"/>
+    <path d="M407 36 h33 m-6 -5 6 5 -6 5 M470 104 h29 m-6 -5 6 5 -6 5 M475 31 h27 m-6 -5 6 5 -6 5 M488 162 H647 m-6 -5 6 5 -6 5"/>
+    <circle cx="460" cy="53" r="3.5" fill="#252525"/><circle cx="674" cy="53" r="3.5" fill="#252525"/>
+  </g>
+  <g fill="#252525" font-family="Times New Roman, Liberation Serif, serif" font-size="22" text-anchor="middle">
+    <text x="211" y="31" font-style="italic">R</text>
+    <text x="334" y="27" font-style="italic">L</text>
+    <text x="421" y="26" font-style="italic">i</text>
+    <text x="65" y="129" font-style="italic">U<tspan font-size="15" baseline-shift="sub">0</tspan></text>
+    <text x="567" y="60">Дуга</text>
+    <text x="567" y="138">Обходная ветвь</text>
+    <text x="485" y="22" font-style="italic">i<tspan font-size="15" baseline-shift="sub">д</tspan></text>
+    <text x="481" y="94" font-style="italic">i<tspan font-size="15" baseline-shift="sub">об</tspan></text>
+    <text x="567" y="180" font-style="italic">u<tspan font-size="15" baseline-shift="sub">д</tspan></text>
+  </g>
+</svg>

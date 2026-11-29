@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="582" height="260" viewBox="0 0 582 260">
+  <title>Одночастотная схема замещения</title>
+  <desc>Генератор, индуктивность и активное сопротивление питают параллельные ветви C, Q и Rш. Стрелка uв обозначает напряжение между шинами.</desc>
+
+  <g fill="none" stroke="#000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Генератор, продольные элементы и шины -->
+    <path d="M 57,117 V 46 H 117
+             M 117,46 a 11,13 0 0 1 22,0 a 11,13 0 0 1 22,0 a 11,13 0 0 1 22,0
+             H 219 M 273,46 H 507 V 123
+             M 507,174 V 226 H 57 V 167" />
+    <circle cx="57" cy="142" r="25" />
+    <rect x="219" y="37" width="54" height="18" />
+
+    <!-- Поперечные ветви C, Q и Rш -->
+    <path d="M 303,46 V 137 M 287,137 H 319 M 287,150 H 319 M 303,150 V 226
+             M 433,46 V 126 M 418,132 L 433,153 V 226" />
+    <rect x="498" y="123" width="18" height="51" />
+
+    <!-- Двусторонняя стрелка напряжения (не проводник) -->
+    <path d="M 371,48 V 224 M 364,62 L 371,48 L 378,62 M 364,210 L 371,224 L 378,210" stroke-width="1.55" />
+  </g>
+
+  <g fill="#000">
+    <circle cx="303" cy="46" r="3.2" />
+    <circle cx="303" cy="226" r="3.2" />
+    <circle cx="433" cy="46" r="3.2" />
+    <circle cx="433" cy="226" r="3.2" />
+  </g>
+
+  <g fill="#000" font-family="Times New Roman, Times, serif" font-size="26">
+    <text x="57" y="150" text-anchor="middle" font-size="22">З~</text>
+    <text x="150" y="28" text-anchor="middle" font-style="italic">L</text>
+    <text x="246" y="28" text-anchor="middle" font-style="italic">R</text>
+    <text x="325" y="133" font-style="italic">C</text>
+    <text x="388" y="143" font-style="italic">u</text>
+    <text x="401" y="149" font-size="17">в</text>
+    <text x="446" y="125">Q</text>
+    <text x="526" y="150" font-style="italic">R</text>
+    <text x="543" y="156" font-size="17">ш</text>
+  </g>
+</svg>
